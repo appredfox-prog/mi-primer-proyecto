@@ -10,8 +10,9 @@ Este proyecto sirve como ejemplo para aprender el flujo de trabajo con GitHub: c
 
 1. Haz un fork del repositorio
 2. Crea una rama: `git checkout -b mi-mejora`
-3. Realiza tus cambios y haz commit
-4. Abre un Pull Request
+3. Realiza tus cambios y haz commit: `git commit -m "descripción del cambio"`
+4. Sube la rama: `git push origin mi-mejora`
+5. Abre un Pull Request desde GitHub
 
 ## Licencia
 
